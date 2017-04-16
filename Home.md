@@ -14,4 +14,6 @@ $ npm install
 $ npm start
 ```
 
+Go to > localhost:8080
+
 (Optionally) edit `server.js`
