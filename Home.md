@@ -24,3 +24,4 @@ The project currently has the following features:
 * Colors change for every message, or stays the same if same person types messages
 * Annotation for everyone who is typing a message currently
 * Easy setting-changer (port, log chat, show users typing, etc.)
+* Optimized for mobile!
