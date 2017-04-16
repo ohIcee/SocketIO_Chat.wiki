@@ -15,3 +15,12 @@ $ npm start
 ```
 
 (Optionally) edit `server.js`
+
+# Features
+The project currently has the following features:
+* Set nickname
+* Chat with anyone
+### Sub-Features
+* Colors change for every message, or stays the same if same person types messages
+* Annotation for everyone who is typing a message currently
+* Easy setting-changer (port, log chat, show users typing, etc.)
