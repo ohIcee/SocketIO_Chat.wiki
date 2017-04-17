@@ -25,3 +25,6 @@ The project currently has the following features:
 * Annotation for everyone who is typing a message currently
 * Easy setting-changer (port, log chat, show users typing, etc.)
 * Optimized for mobile!
+* See active users
+* Check for duplicates
+* Almost every line of code commented
