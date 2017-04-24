@@ -1,5 +1,7 @@
 Welcome to the SocketIO_Chat wiki!
 
+// The project is not finished. Not anywhere close. Please beware of bugs when using
+
 # Quick start
 Prequisite: 
 * [Git](https://git-scm.com/)
